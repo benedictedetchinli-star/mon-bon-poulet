@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mon bon poulet — poulet local savoureux, grillé avec soin. Découvrez notre menu et commandez sur WhatsApp.">
+  <title> Mon Bon Poulet Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logos MBP2.jpeg"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">LE BON GOÛT DU POULET LOCAL — FRAIS, GÉNÉREUX, SAVOUREUX</div>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Mon bon poulet, accueil">
+      <img src="logos MBP2.jpeg" class="logo"/>
+      <span><strong>MON BON POULET 
+      </strong><small> DU bon poulet local</small></span>
+    </a>
+    
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a><a href="#menu">Notre menu</a><a href="#apropos">Notre promesse</a><a href="#commande">Commander</a>
+    </nav>
+    <a class="header-cta" href="#commande">Commander <span>↗</span></a>
+  </header>
+
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> LE PLAISIR DU LOCAL</div>
+        <h1>Du bon poulet.<br><em>Du vrai plaisir.</em></h1>
+        <p>Craquez pour le goût généreux de notre poulet local, préparé avec soin et accompagné comme vous l’aimez.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Découvrir le menu <span>→</span></a>
+          <a class="text-link" href="#apropos">Pourquoi nous choisir ?</a>
+        </div>
+        <div class="hero-note"><span class="stars">★★★★★</span><span>Le goût qui rassemble autour de la table</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="round-stamp"><span>100%</span><small>PLAISIR<br>LOCAL</small></div>
+        <div class="image-caption"><span>CHAUD & SAVOUREUX</span><b>À chaque bouchée.</b></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">♨</span><span><b>Préparé avec soin</b><small>Du goût dans chaque détail</small></span></div>
+      <div><span class="benefit-icon">✦</span><span><b>Saveurs généreuses</b><small>Pour les petites et grandes faims</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Commande facile</b><small>Directement sur WhatsApp</small></span></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> FAITES-VOUS PLAISIR</div><h2>Nos incontournables</h2></div>
+        <p>Choisissez vos envies, ajoutez-les au panier et envoyez votre commande en quelques secondes.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="price-note">* Les prix affichés sont des exemples à personnaliser selon votre carte et vos tarifs réels.</p>
+    </section>
+
+    <section class="banner" id="apropos">
+      <div class="banner-photo"></div>
+      <div class="banner-copy">
+        <div class="eyebrow light"><span></span> NOTRE PROMESSE</div>
+        <h2>Le goût du local,<br><em>le plaisir du partage.</em></h2>
+        <p>Chez mon bon poulet, nous voulons faire de chaque repas un moment de plaisir. Une cuisine généreuse, une préparation soignée et un accueil chaleureux : voilà notre engagement.</p>
+        <a class="btn btn-light" href="#commande">Je passe commande <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="order-section section" id="commande">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> C'EST À VOUS DE JOUER</div><h2>Votre commande</h2></div>
+        <p>Vérifiez votre panier, renseignez les informations utiles et transmettez-nous votre commande sur WhatsApp.</p>
+      </div>
+      <div class="order-layout">
+        <div class="cart-panel">
+          <div class="panel-title"><h3>Votre panier</h3><span id="cartCount">0 article</span></div>
+          <div id="cartItems" class="cart-items"><div class="empty-cart">Votre panier est encore vide.<br><a href="#menu">Voir le menu →</a></div></div>
+          <div class="total-line"><span>Total estimé</span><strong id="cartTotal">0 FCFA</strong></div>
+          <p class="cart-help">Le montant définitif et les éventuels frais de livraison seront confirmés avec vous sur WhatsApp.</p>
+        </div>
+        <form class="order-form" id="orderForm">
+          <h3>Informations de commande</h3>
+          <label>Votre nom<input type="text" id="customerName" placeholder="Ex. Ama" required></label>
+          <label>Votre numéro de téléphone<input type="tel" id="customerPhone" placeholder="Ex. 90 00 00 00" required></label>
+          <div class="form-row">
+            <label>Vous souhaitez<select id="orderType"><option value="Livraison">Être livré(e)</option><option value="À emporter">Récupérer ma commande</option></select></label>
+            <label>Heure souhaitée<input type="text" id="orderTime" placeholder="Ex. 13h"></label>
+          </div>
+          <label>Adresse ou quartier<textarea id="customerAddress" rows="2" placeholder="Votre quartier / repère (utile pour la livraison)"></textarea></label>
+          <label>Un détail à préciser ?<textarea id="customerNote" rows="2" placeholder="Accompagnement, préférence, précision..."></textarea></label>
+          <button class="btn btn-primary submit-btn" type="submit">Envoyer ma commande sur WhatsApp <span>↗</span></button>
+          <p class="secure-note">Votre commande sera envoyée dans WhatsApp. Elle sera confirmée par notre équipe.</p>
+          <p class="form-error" id="formError" role="alert"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#accueil">
+      <img src="logos MBP2.jpeg" class="logo"/>
+      <span>
+        <strong>Mon bon poulet local</strong>
+        <small>MON BON POULET LOCAL</small>
+      </span>
+    </a>
+    <p>Du bon poulet, du vrai plaisir.</p>
+    <a href="https://wa.me/22891494039" target="_blank" rel="noopener">WhatsApp : +228 91 49 40 39 ↗</a>
+    <small>© <span id="year"></span> Mon bon poulet local. Tous droits réservés.</small>
+  </footer>
+  <a class="floating-wa" href="https://wa.me/22891494039?text=Bonjour%20Mon%20bon%20poulet%20local%2C%20je%20souhaite%20avoir%20des%20informations." target="_blank" rel="noopener" aria-label="Contacter Mon bon poulet local sur WhatsApp">✆</a>
+  <script src="script.js"></script>
+</body>
+</html>

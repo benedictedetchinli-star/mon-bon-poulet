@@ -1,0 +1,23 @@
+Mon bon poulet local — SITE WEB
+
+Fichiers :
+- index.html : structure du site
+- style.css : design et mise en page
+- script.js : menu, panier et envoi de commande WhatsApp
+
+Pour ouvrir le site :
+1. Décompressez le dossier.
+2. Double-cliquez sur index.html.
+3. Le site s'ouvre dans votre navigateur.
+
+Pour modifier les plats et les prix :
+Ouvrez script.js et modifiez la liste `products` au début du fichier.
+Les prix fournis sont des exemples à remplacer par vos vrais tarifs.
+
+WhatsApp :
+Le site utilise le numéro +228 91 49 40 39
+Pour le changer, modifiez WHATSAPP_NUMBER dans script.js et le lien wa.me dans index.html.
+
+Important :
+Le formulaire prépare une commande et l'ouvre dans WhatsApp. Le client doit appuyer sur Envoyer dans WhatsApp.
+Les photos sont chargées depuis Unsplash : une connexion Internet est nécessaire pour les afficher.
